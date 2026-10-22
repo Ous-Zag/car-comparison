@@ -2,25 +2,26 @@
   {
     "id": 0,
     "brand": "Audi",
-    "model": "A3",
-    "trim": "35 TFSI S-Tronic",
-    "price": 123990,
+    "model": "A3 Berline",
+    "trim": "35 TFSI Dynamic Edition",
+    "price": 149990,
     "warning": false,
     "badge": "Available · Audi Tunisia",
-    "verdict": "Audi A3 (35 TFSI S-Tronic). Starting from 123,990 TND. Imported by Audi Tunisie. Verify current pricing and availability at your nearest dealer.",
+    "verdict": "Audi A3 Berline (35 TFSI Dynamic Edition). Starting from 149,990 TND. Madness Deals offer. Imported by ENNAKL Automobiles. Verify current pricing and availability at your nearest dealer.",
     "pros": [
-      "4 airbags — front and side protection",
-      "AEB emergency braking standard"
+      "6 airbags — full safety coverage",
+      "Adaptive cruise control (ACC)"
     ],
     "cons": [
-      "Only 2-year warranty — below market average"
+      "3-year warranty — shorter than the 5-year offers common in Tunisia",
+      "No AEB emergency braking listed for this trim"
     ],
     "ratings": {
       "space": 3,
       "power": 3,
-      "economy": 3,
-      "safety": 5,
-      "equip": 3,
+      "economy": 4,
+      "safety": 4,
+      "equip": 4,
       "sav": 3
     },
     "specs": [
@@ -29,7 +30,7 @@
         "rows": [
           [
             "Price TTC",
-            "123,990 TND",
+            "149,990 TND",
             0
           ],
           [
@@ -39,8 +40,8 @@
           ],
           [
             "Warranty",
-            "2 ans",
-            -1
+            "3 ans",
+            0
           ],
           [
             "Energy / Fuel",
@@ -49,7 +50,7 @@
           ],
           [
             "Importer",
-            "Audi Tunisie",
+            "ENNAKL Automobiles",
             0
           ]
         ]
@@ -64,7 +65,174 @@
           ],
           [
             "Gearbox",
-            "Auto DCT 7",
+            "Auto 8-speed",
+            0
+          ],
+          [
+            "Known engine defect",
+            "None known",
+            1
+          ]
+        ]
+      },
+      {
+        "section": "Dimensions & boot",
+        "rows": [
+          [
+            "Boot volume",
+            "425 L",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Performance & fuel economy",
+        "rows": [
+          [
+            "Mixed consumption",
+            "5.4 L/100km",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Safety systems",
+        "rows": [
+          [
+            "Airbags",
+            "6 airbags",
+            1
+          ],
+          [
+            "AEB emergency braking",
+            "N/A",
+            0
+          ],
+          [
+            "Hill descent control",
+            "N/A",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Driving aids",
+        "rows": [
+          [
+            "Adaptive ACC",
+            "Standard",
+            1
+          ]
+        ]
+      },
+      {
+        "section": "Comfort & technology",
+        "rows": [
+          [
+            "Headlights",
+            "Not verified",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Warranty & after-sales",
+        "rows": [
+          [
+            "Warranty coverage",
+            "3 ans",
+            0
+          ],
+          [
+            "After-sales network",
+            "ENNAKL Automobiles",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Source",
+        "rows": [
+          [
+            "Data source",
+            "automobile.tn · October 2026",
+            0
+          ],
+          [
+            "Price type",
+            "Starting price TTC (base trim)",
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "brand": "Audi",
+    "model": "A3 Sportback",
+    "trim": "35 TFSI Tech Line",
+    "price": 139990,
+    "warning": false,
+    "badge": "Available · Audi Tunisia",
+    "verdict": "Audi A3 Sportback (35 TFSI Tech Line). Starting from 139,990 TND. Madness Deals offer. Imported by ENNAKL Automobiles. Verify current pricing and availability at your nearest dealer.",
+    "pros": [
+      "6 airbags — full safety coverage"
+    ],
+    "cons": [
+      "3-year warranty — shorter than the 5-year offers common in Tunisia",
+      "No AEB emergency braking listed for this trim"
+    ],
+    "ratings": {
+      "space": 3,
+      "power": 3,
+      "economy": 4,
+      "safety": 4,
+      "equip": 3,
+      "sav": 3
+    },
+    "specs": [
+      {
+        "section": "General information",
+        "rows": [
+          [
+            "Price TTC",
+            "139,990 TND",
+            0
+          ],
+          [
+            "Body type",
+            "Compacte",
+            0
+          ],
+          [
+            "Warranty",
+            "3 ans",
+            0
+          ],
+          [
+            "Energy / Fuel",
+            "Essence",
+            0
+          ],
+          [
+            "Importer",
+            "ENNAKL Automobiles",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Engine & power",
+        "rows": [
+          [
+            "Power",
+            "150 CH",
+            0
+          ],
+          [
+            "Gearbox",
+            "Auto 8-speed",
             0
           ],
           [
@@ -89,7 +257,7 @@
         "rows": [
           [
             "Mixed consumption",
-            "5.5 L/100km",
+            "5.4 L/100km",
             0
           ]
         ]
@@ -99,13 +267,13 @@
         "rows": [
           [
             "Airbags",
-            "4 airbags",
+            "6 airbags",
             1
           ],
           [
             "AEB emergency braking",
-            "Standard",
-            1
+            "N/A",
+            0
           ],
           [
             "Hill descent control",
@@ -129,7 +297,7 @@
         "rows": [
           [
             "Headlights",
-            "LED",
+            "Not verified",
             0
           ]
         ]
@@ -139,12 +307,12 @@
         "rows": [
           [
             "Warranty coverage",
-            "2 ans",
-            -1
+            "3 ans",
+            0
           ],
           [
             "After-sales network",
-            "Audi Tunisie",
+            "ENNAKL Automobiles",
             0
           ]
         ]
@@ -154,7 +322,7 @@
         "rows": [
           [
             "Data source",
-            "automobile.tn · March 2026",
+            "automobile.tn · October 2026",
             0
           ],
           [
@@ -170,23 +338,23 @@
     "id": 1,
     "brand": "Audi",
     "model": "Q2",
-    "trim": "35 TFSI S-Tronic",
-    "price": 138990,
+    "trim": "35 TFSI Black Limited BVA",
+    "price": 145000,
     "warning": false,
     "badge": "Available · Audi Tunisia",
-    "verdict": "Audi Q2 (35 TFSI S-Tronic). Starting from 138,990 TND. Imported by Audi Tunisie. Verify current pricing and availability at your nearest dealer.",
+    "verdict": "Audi Q2 (35 TFSI Black Limited BVA). Starting from 145,000 TND. Black Weeks Deals offer. Imported by ENNAKL Automobiles. Verify current pricing and availability at your nearest dealer.",
     "pros": [
-      "4 airbags — front and side protection",
-      "AEB emergency braking standard"
+      "6 airbags — full safety coverage"
     ],
     "cons": [
-      "Only 2-year warranty — below market average"
+      "3-year warranty — shorter than the 5-year offers common in Tunisia",
+      "No AEB emergency braking listed for this trim"
     ],
     "ratings": {
       "space": 3,
       "power": 3,
       "economy": 3,
-      "safety": 5,
+      "safety": 4,
       "equip": 3,
       "sav": 3
     },
@@ -196,7 +364,7 @@
         "rows": [
           [
             "Price TTC",
-            "138,990 TND",
+            "145,000 TND",
             0
           ],
           [
@@ -206,8 +374,8 @@
           ],
           [
             "Warranty",
-            "2 ans",
-            -1
+            "3 ans",
+            0
           ],
           [
             "Energy / Fuel",
@@ -216,7 +384,7 @@
           ],
           [
             "Importer",
-            "Audi Tunisie",
+            "ENNAKL Automobiles",
             0
           ]
         ]
@@ -231,7 +399,7 @@
           ],
           [
             "Gearbox",
-            "Auto DCT 7",
+            "Auto 8-speed",
             0
           ],
           [
@@ -246,7 +414,7 @@
         "rows": [
           [
             "Boot volume",
-            "355 L",
+            "405 L",
             0
           ]
         ]
@@ -256,7 +424,7 @@
         "rows": [
           [
             "Mixed consumption",
-            "5.8 L/100km",
+            "6.0 L/100km",
             0
           ]
         ]
@@ -266,13 +434,13 @@
         "rows": [
           [
             "Airbags",
-            "4 airbags",
+            "6 airbags",
             1
           ],
           [
             "AEB emergency braking",
-            "Standard",
-            1
+            "N/A",
+            0
           ],
           [
             "Hill descent control",
@@ -306,12 +474,12 @@
         "rows": [
           [
             "Warranty coverage",
-            "2 ans",
-            -1
+            "3 ans",
+            0
           ],
           [
             "After-sales network",
-            "Audi Tunisie",
+            "ENNAKL Automobiles",
             0
           ]
         ]
@@ -321,7 +489,7 @@
         "rows": [
           [
             "Data source",
-            "automobile.tn · March 2026",
+            "automobile.tn · October 2026",
             0
           ],
           [
@@ -337,26 +505,24 @@
     "id": 2,
     "brand": "Audi",
     "model": "Q3",
-    "trim": "35 TFSI Advanced",
-    "price": 175990,
+    "trim": "1.4 TFSI Advanced Line S-tronic",
+    "price": 209000,
     "warning": false,
-    "badge": "Available · Audi Tunisia",
-    "verdict": "Audi Q3 (35 TFSI Advanced). Starting from 175,990 TND. Imported by Audi Tunisie. Verify current pricing and availability at your nearest dealer.",
+    "badge": "Pre-order · Audi Tunisia",
+    "verdict": "Audi Q3 (1.4 TFSI Advanced Line S-tronic). Starting from 209,000 TND. New generation. Imported by ENNAKL Automobiles. Verify current pricing and availability at your nearest dealer.",
     "pros": [
-      "4 airbags — front and side protection",
-      "Adaptive cruise control (ACC)",
-      "AEB emergency braking standard",
-      "Generous boot space: 530 L"
+      "7 airbags — full safety coverage"
     ],
     "cons": [
-      "Only 2-year warranty — below market average"
+      "3-year warranty — shorter than the 5-year offers common in Tunisia",
+      "Pre-order only — delivery date not confirmed"
     ],
     "ratings": {
       "space": 4,
       "power": 3,
       "economy": 3,
-      "safety": 5,
-      "equip": 4,
+      "safety": 4,
+      "equip": 3,
       "sav": 3
     },
     "specs": [
@@ -365,7 +531,7 @@
         "rows": [
           [
             "Price TTC",
-            "175,990 TND",
+            "209,000 TND",
             0
           ],
           [
@@ -375,8 +541,8 @@
           ],
           [
             "Warranty",
-            "2 ans",
-            -1
+            "3 ans",
+            0
           ],
           [
             "Energy / Fuel",
@@ -385,7 +551,7 @@
           ],
           [
             "Importer",
-            "Audi Tunisie",
+            "ENNAKL Automobiles",
             0
           ]
         ]
@@ -400,7 +566,7 @@
           ],
           [
             "Gearbox",
-            "Auto S-Tronic",
+            "Auto 7-speed",
             0
           ],
           [
@@ -415,7 +581,7 @@
         "rows": [
           [
             "Boot volume",
-            "530 L",
+            "488 L",
             0
           ]
         ]
@@ -425,7 +591,7 @@
         "rows": [
           [
             "Mixed consumption",
-            "6.1 L/100km",
+            "5.9 L/100km",
             0
           ]
         ]
@@ -435,7 +601,175 @@
         "rows": [
           [
             "Airbags",
-            "4 airbags",
+            "7 airbags",
+            1
+          ],
+          [
+            "AEB emergency braking",
+            "Not verified",
+            0
+          ],
+          [
+            "Hill descent control",
+            "N/A",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Driving aids",
+        "rows": [
+          [
+            "Adaptive ACC",
+            "Not verified",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Comfort & technology",
+        "rows": [
+          [
+            "Headlights",
+            "Not verified",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Warranty & after-sales",
+        "rows": [
+          [
+            "Warranty coverage",
+            "3 ans",
+            0
+          ],
+          [
+            "After-sales network",
+            "ENNAKL Automobiles",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Source",
+        "rows": [
+          [
+            "Data source",
+            "automobile.tn · October 2026",
+            0
+          ],
+          [
+            "Price type",
+            "Starting price TTC (base trim)",
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 202,
+    "brand": "Audi",
+    "model": "Q3 Sportback",
+    "trim": "1.4 TFSI S-Line S-tronic",
+    "price": 229000,
+    "warning": false,
+    "badge": "Pre-order · Audi Tunisia",
+    "verdict": "Audi Q3 Sportback (1.4 TFSI S-Line S-tronic). Starting from 229,000 TND. New generation. Imported by ENNAKL Automobiles. Verify current pricing and availability at your nearest dealer.",
+    "pros": [
+      "7 airbags — full safety coverage",
+      "AEB emergency braking standard"
+    ],
+    "cons": [
+      "3-year warranty — shorter than the 5-year offers common in Tunisia",
+      "Pre-order only — delivery date not confirmed"
+    ],
+    "ratings": {
+      "space": 4,
+      "power": 3,
+      "economy": 3,
+      "safety": 5,
+      "equip": 3,
+      "sav": 3
+    },
+    "specs": [
+      {
+        "section": "General information",
+        "rows": [
+          [
+            "Price TTC",
+            "229,000 TND",
+            0
+          ],
+          [
+            "Body type",
+            "SUV",
+            0
+          ],
+          [
+            "Warranty",
+            "3 ans",
+            0
+          ],
+          [
+            "Energy / Fuel",
+            "Essence",
+            0
+          ],
+          [
+            "Importer",
+            "ENNAKL Automobiles",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Engine & power",
+        "rows": [
+          [
+            "Power",
+            "150 CH",
+            0
+          ],
+          [
+            "Gearbox",
+            "Auto 7-speed",
+            0
+          ],
+          [
+            "Known engine defect",
+            "None known",
+            1
+          ]
+        ]
+      },
+      {
+        "section": "Dimensions & boot",
+        "rows": [
+          [
+            "Boot volume",
+            "488 L",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Performance & fuel economy",
+        "rows": [
+          [
+            "Mixed consumption",
+            "5.9 L/100km",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Safety systems",
+        "rows": [
+          [
+            "Airbags",
+            "7 airbags",
             1
           ],
           [
@@ -455,8 +789,8 @@
         "rows": [
           [
             "Adaptive ACC",
-            "Standard",
-            1
+            "Not verified",
+            0
           ]
         ]
       },
@@ -465,7 +799,7 @@
         "rows": [
           [
             "Headlights",
-            "LED",
+            "Not verified",
             0
           ]
         ]
@@ -475,12 +809,12 @@
         "rows": [
           [
             "Warranty coverage",
-            "2 ans",
-            -1
+            "3 ans",
+            0
           ],
           [
             "After-sales network",
-            "Audi Tunisie",
+            "ENNAKL Automobiles",
             0
           ]
         ]
@@ -490,7 +824,7 @@
         "rows": [
           [
             "Data source",
-            "automobile.tn · March 2026",
+            "automobile.tn · October 2026",
             0
           ],
           [
@@ -503,30 +837,375 @@
     ]
   },
   {
-    "id": 3,
+    "id": 203,
     "brand": "Audi",
-    "model": "Q5",
-    "trim": "40 TDI",
-    "price": 247990,
+    "model": "A5",
+    "trim": "TFSI Advanced",
+    "price": 209990,
     "warning": false,
     "badge": "Available · Audi Tunisia",
-    "verdict": "Audi Q5 (40 TDI). Starting from 247,990 TND. Imported by Audi Tunisie. Verify current pricing and availability at your nearest dealer.",
+    "verdict": "Audi A5 (TFSI Advanced). Starting from 209,990 TND. Madness Deals: 10,000 DT off the 219,990 DT list price. Imported by ENNAKL Automobiles. Verify current pricing and availability at your nearest dealer.",
     "pros": [
-      "High-performance engine: 204 hp",
-      "6 airbags — full safety coverage",
-      "Adaptive cruise control (ACC)",
-      "AEB emergency braking standard",
-      "Hill descent control — ideal for families",
-      "Full LED headlights"
+      "7 airbags — full safety coverage",
+      "Matrix LED headlights"
     ],
     "cons": [
-      "Only 2-year warranty — below market average"
+      "3-year warranty — shorter than the 5-year offers common in Tunisia",
+      "High fuel consumption: 7.3 L/100km",
+      "No AEB emergency braking listed for this trim"
+    ],
+    "ratings": {
+      "space": 3,
+      "power": 3,
+      "economy": 2,
+      "safety": 4,
+      "equip": 3,
+      "sav": 3
+    },
+    "specs": [
+      {
+        "section": "General information",
+        "rows": [
+          [
+            "Price TTC",
+            "209,990 TND",
+            0
+          ],
+          [
+            "Body type",
+            "Berline",
+            0
+          ],
+          [
+            "Warranty",
+            "3 ans",
+            0
+          ],
+          [
+            "Energy / Fuel",
+            "Essence",
+            0
+          ],
+          [
+            "Importer",
+            "ENNAKL Automobiles",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Engine & power",
+        "rows": [
+          [
+            "Power",
+            "150 CH",
+            0
+          ],
+          [
+            "Gearbox",
+            "Auto 7-speed",
+            0
+          ],
+          [
+            "Known engine defect",
+            "None known",
+            1
+          ]
+        ]
+      },
+      {
+        "section": "Dimensions & boot",
+        "rows": [
+          [
+            "Boot volume",
+            "445 L",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Performance & fuel economy",
+        "rows": [
+          [
+            "Mixed consumption",
+            "7.3 L/100km",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Safety systems",
+        "rows": [
+          [
+            "Airbags",
+            "7 airbags",
+            1
+          ],
+          [
+            "AEB emergency braking",
+            "N/A",
+            0
+          ],
+          [
+            "Hill descent control",
+            "N/A",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Driving aids",
+        "rows": [
+          [
+            "Adaptive ACC",
+            "Not verified",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Comfort & technology",
+        "rows": [
+          [
+            "Headlights",
+            "Matrix LED",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Warranty & after-sales",
+        "rows": [
+          [
+            "Warranty coverage",
+            "3 ans",
+            0
+          ],
+          [
+            "After-sales network",
+            "ENNAKL Automobiles",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Source",
+        "rows": [
+          [
+            "Data source",
+            "automobile.tn · October 2026",
+            0
+          ],
+          [
+            "Price type",
+            "Starting price TTC (base trim)",
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "brand": "Audi",
+    "model": "A6 Sportback e-tron",
+    "trim": "100 kWh Performance",
+    "price": 209990,
+    "warning": false,
+    "badge": "Available · Audi Tunisia",
+    "verdict": "Audi A6 Sportback e-tron (100 kWh Performance). Starting from 209,990 TND. Madness Deals offer, free charging wallbox. Imported by ENNAKL Automobiles. Verify current pricing and availability at your nearest dealer.",
+    "pros": [
+      "Zero-emission electric powertrain",
+      "High-performance engine: 367 hp",
+      "6 airbags — full safety coverage",
+      "Generous boot space: 502 L",
+      "Long WLTP range: 757 km",
+      "Battery warranty: 8 years or 160,000 km",
+      "Matrix LED headlights"
+    ],
+    "cons": [
+      "3-year warranty — shorter than the 5-year offers common in Tunisia",
+      "No AEB emergency braking listed for this trim"
     ],
     "ratings": {
       "space": 4,
-      "power": 4,
-      "economy": 3,
-      "safety": 5,
+      "power": 5,
+      "economy": 5,
+      "safety": 4,
+      "equip": 3,
+      "sav": 3
+    },
+    "specs": [
+      {
+        "section": "General information",
+        "rows": [
+          [
+            "Price TTC",
+            "209,990 TND",
+            0
+          ],
+          [
+            "Body type",
+            "Berline",
+            0
+          ],
+          [
+            "Warranty",
+            "3 ans + batterie 8 ans ou 160,000 km",
+            1
+          ],
+          [
+            "Energy / Fuel",
+            "Électrique",
+            0
+          ],
+          [
+            "Importer",
+            "ENNAKL Automobiles",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Engine & power",
+        "rows": [
+          [
+            "Power",
+            "367 CH",
+            1
+          ],
+          [
+            "Gearbox",
+            "Auto",
+            0
+          ],
+          [
+            "Known engine defect",
+            "None known",
+            1
+          ]
+        ]
+      },
+      {
+        "section": "Dimensions & boot",
+        "rows": [
+          [
+            "Boot volume",
+            "502 L",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Performance & fuel economy",
+        "rows": [
+          [
+            "Mixed consumption",
+            "0 (electric) · 15.9 kWh/100km · 757 km WLTP range",
+            1
+          ]
+        ]
+      },
+      {
+        "section": "Safety systems",
+        "rows": [
+          [
+            "Airbags",
+            "6 airbags",
+            1
+          ],
+          [
+            "AEB emergency braking",
+            "N/A",
+            0
+          ],
+          [
+            "Hill descent control",
+            "N/A",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Driving aids",
+        "rows": [
+          [
+            "Adaptive ACC",
+            "Not verified",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Comfort & technology",
+        "rows": [
+          [
+            "Headlights",
+            "Matrix LED",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Warranty & after-sales",
+        "rows": [
+          [
+            "Warranty coverage",
+            "3 ans + batterie 8 ans ou 160,000 km",
+            1
+          ],
+          [
+            "After-sales network",
+            "ENNAKL Automobiles",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Source",
+        "rows": [
+          [
+            "Data source",
+            "automobile.tn · October 2026",
+            0
+          ],
+          [
+            "Price type",
+            "Starting price TTC (base trim)",
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "brand": "Audi",
+    "model": "Q6 e-tron",
+    "trim": "100 kWh Quattro S-line",
+    "price": 234990,
+    "warning": false,
+    "badge": "Available · Audi Tunisia",
+    "verdict": "Audi Q6 e-tron (100 kWh Quattro S-line). Starting from 234,990 TND. Madness Deals offer, free charging wallbox. Imported by ENNAKL Automobiles. Verify current pricing and availability at your nearest dealer.",
+    "pros": [
+      "Zero-emission electric powertrain",
+      "High-performance engine: 388 hp",
+      "6 airbags — full safety coverage",
+      "Adaptive cruise control (ACC)",
+      "Generous boot space: 526 L",
+      "Long WLTP range: 619 km",
+      "Battery warranty: 8 years or 160,000 km",
+      "Matrix LED headlights"
+    ],
+    "cons": [
+      "3-year warranty — shorter than the 5-year offers common in Tunisia",
+      "No AEB emergency braking listed for this trim"
+    ],
+    "ratings": {
+      "space": 4,
+      "power": 5,
+      "economy": 5,
+      "safety": 4,
       "equip": 4,
       "sav": 3
     },
@@ -536,7 +1215,7 @@
         "rows": [
           [
             "Price TTC",
-            "247,990 TND",
+            "234,990 TND",
             0
           ],
           [
@@ -546,17 +1225,17 @@
           ],
           [
             "Warranty",
-            "2 ans",
-            -1
+            "3 ans + batterie 8 ans ou 160,000 km",
+            1
           ],
           [
             "Energy / Fuel",
-            "Diesel",
+            "Électrique",
             0
           ],
           [
             "Importer",
-            "Audi Tunisie",
+            "ENNAKL Automobiles",
             0
           ]
         ]
@@ -566,12 +1245,12 @@
         "rows": [
           [
             "Power",
-            "204 CH",
+            "388 CH",
             1
           ],
           [
             "Gearbox",
-            "Auto S-Tronic",
+            "Auto",
             0
           ],
           [
@@ -586,7 +1265,7 @@
         "rows": [
           [
             "Boot volume",
-            "550 L",
+            "526 L",
             0
           ]
         ]
@@ -596,8 +1275,8 @@
         "rows": [
           [
             "Mixed consumption",
-            "5.7 L/100km",
-            0
+            "0 (electric) · 19.5 kWh/100km · 619 km WLTP range",
+            1
           ]
         ]
       },
@@ -611,178 +1290,8 @@
           ],
           [
             "AEB emergency braking",
-            "Standard",
-            1
-          ],
-          [
-            "Hill descent control",
-            "Standard",
-            1
-          ]
-        ]
-      },
-      {
-        "section": "Driving aids",
-        "rows": [
-          [
-            "Adaptive ACC",
-            "Standard",
-            1
-          ]
-        ]
-      },
-      {
-        "section": "Comfort & technology",
-        "rows": [
-          [
-            "Headlights",
-            "Full LED",
-            1
-          ]
-        ]
-      },
-      {
-        "section": "Warranty & after-sales",
-        "rows": [
-          [
-            "Warranty coverage",
-            "2 ans",
-            -1
-          ],
-          [
-            "After-sales network",
-            "Audi Tunisie",
+            "N/A",
             0
-          ]
-        ]
-      },
-      {
-        "section": "Source",
-        "rows": [
-          [
-            "Data source",
-            "automobile.tn · March 2026",
-            0
-          ],
-          [
-            "Price type",
-            "Starting price TTC (base trim)",
-            0
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "id": 4,
-    "brand": "Audi",
-    "model": "A6",
-    "trim": "45 TFSI",
-    "price": 285990,
-    "warning": false,
-    "badge": "Available · Audi Tunisia",
-    "verdict": "Audi A6 (45 TFSI). Starting from 285,990 TND. Imported by Audi Tunisie. Verify current pricing and availability at your nearest dealer.",
-    "pros": [
-      "High-performance engine: 245 hp",
-      "6 airbags — full safety coverage",
-      "Adaptive cruise control (ACC)",
-      "AEB emergency braking standard",
-      "Generous boot space: 530 L"
-    ],
-    "cons": [
-      "Only 2-year warranty — below market average"
-    ],
-    "ratings": {
-      "space": 4,
-      "power": 4,
-      "economy": 2,
-      "safety": 5,
-      "equip": 4,
-      "sav": 3
-    },
-    "specs": [
-      {
-        "section": "General information",
-        "rows": [
-          [
-            "Price TTC",
-            "285,990 TND",
-            -1
-          ],
-          [
-            "Body type",
-            "Berline",
-            0
-          ],
-          [
-            "Warranty",
-            "2 ans",
-            -1
-          ],
-          [
-            "Energy / Fuel",
-            "Essence",
-            0
-          ],
-          [
-            "Importer",
-            "Audi Tunisie",
-            0
-          ]
-        ]
-      },
-      {
-        "section": "Engine & power",
-        "rows": [
-          [
-            "Power",
-            "245 CH",
-            1
-          ],
-          [
-            "Gearbox",
-            "Auto S-Tronic",
-            0
-          ],
-          [
-            "Known engine defect",
-            "None known",
-            1
-          ]
-        ]
-      },
-      {
-        "section": "Dimensions & boot",
-        "rows": [
-          [
-            "Boot volume",
-            "530 L",
-            0
-          ]
-        ]
-      },
-      {
-        "section": "Performance & fuel economy",
-        "rows": [
-          [
-            "Mixed consumption",
-            "7.2 L/100km",
-            0
-          ]
-        ]
-      },
-      {
-        "section": "Safety systems",
-        "rows": [
-          [
-            "Airbags",
-            "6 airbags",
-            1
-          ],
-          [
-            "AEB emergency braking",
-            "Standard",
-            1
           ],
           [
             "Hill descent control",
@@ -816,12 +1325,12 @@
         "rows": [
           [
             "Warranty coverage",
-            "2 ans",
-            -1
+            "3 ans + batterie 8 ans ou 160,000 km",
+            1
           ],
           [
             "After-sales network",
-            "Audi Tunisie",
+            "ENNAKL Automobiles",
             0
           ]
         ]
@@ -831,7 +1340,349 @@
         "rows": [
           [
             "Data source",
-            "automobile.tn · March 2026",
+            "automobile.tn · October 2026",
+            0
+          ],
+          [
+            "Price type",
+            "Starting price TTC (base trim)",
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "brand": "Audi",
+    "model": "Q6 Sportback e-tron",
+    "trim": "100 kWh Quattro S-line",
+    "price": 279000,
+    "warning": false,
+    "badge": "Available · Audi Tunisia",
+    "verdict": "Audi Q6 Sportback e-tron (100 kWh Quattro S-line). Starting from 279,000 TND. Black Weeks Deals offer, free charging wallbox. Imported by ENNAKL Automobiles. Verify current pricing and availability at your nearest dealer.",
+    "pros": [
+      "Zero-emission electric powertrain",
+      "High-performance engine: 388 hp",
+      "6 airbags — full safety coverage",
+      "Generous boot space: 511 L",
+      "Long WLTP range: 630 km",
+      "Battery warranty: 8 years or 160,000 km",
+      "Matrix LED headlights"
+    ],
+    "cons": [
+      "3-year warranty — shorter than the 5-year offers common in Tunisia",
+      "No AEB emergency braking listed for this trim"
+    ],
+    "ratings": {
+      "space": 4,
+      "power": 5,
+      "economy": 5,
+      "safety": 4,
+      "equip": 3,
+      "sav": 3
+    },
+    "specs": [
+      {
+        "section": "General information",
+        "rows": [
+          [
+            "Price TTC",
+            "279,000 TND",
+            0
+          ],
+          [
+            "Body type",
+            "SUV",
+            0
+          ],
+          [
+            "Warranty",
+            "3 ans + batterie 8 ans ou 160,000 km",
+            1
+          ],
+          [
+            "Energy / Fuel",
+            "Électrique",
+            0
+          ],
+          [
+            "Importer",
+            "ENNAKL Automobiles",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Engine & power",
+        "rows": [
+          [
+            "Power",
+            "388 CH",
+            1
+          ],
+          [
+            "Gearbox",
+            "Auto",
+            0
+          ],
+          [
+            "Known engine defect",
+            "None known",
+            1
+          ]
+        ]
+      },
+      {
+        "section": "Dimensions & boot",
+        "rows": [
+          [
+            "Boot volume",
+            "511 L",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Performance & fuel economy",
+        "rows": [
+          [
+            "Mixed consumption",
+            "0 (electric) · 18.7 kWh/100km · 630 km WLTP range",
+            1
+          ]
+        ]
+      },
+      {
+        "section": "Safety systems",
+        "rows": [
+          [
+            "Airbags",
+            "6 airbags",
+            1
+          ],
+          [
+            "AEB emergency braking",
+            "N/A",
+            0
+          ],
+          [
+            "Hill descent control",
+            "N/A",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Driving aids",
+        "rows": [
+          [
+            "Adaptive ACC",
+            "Not verified",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Comfort & technology",
+        "rows": [
+          [
+            "Headlights",
+            "Matrix LED",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Warranty & after-sales",
+        "rows": [
+          [
+            "Warranty coverage",
+            "3 ans + batterie 8 ans ou 160,000 km",
+            1
+          ],
+          [
+            "After-sales network",
+            "ENNAKL Automobiles",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Source",
+        "rows": [
+          [
+            "Data source",
+            "automobile.tn · October 2026",
+            0
+          ],
+          [
+            "Price type",
+            "Starting price TTC (base trim)",
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "brand": "Audi",
+    "model": "Q8",
+    "trim": "55 TFSI Quattro",
+    "price": 525000,
+    "warning": false,
+    "badge": "On order · Audi Tunisia",
+    "verdict": "Audi Q8 (55 TFSI Quattro). Starting from 525,000 TND. Built to order only. Imported by ENNAKL Automobiles. Verify current pricing and availability at your nearest dealer.",
+    "pros": [
+      "Mild-hybrid assistance",
+      "High-performance engine: 340 hp",
+      "Generous boot space: 605 L"
+    ],
+    "cons": [
+      "3-year warranty — shorter than the 5-year offers common in Tunisia",
+      "Built to order — long wait, very high price"
+    ],
+    "ratings": {
+      "space": 5,
+      "power": 5,
+      "economy": 3,
+      "safety": 4,
+      "equip": 3,
+      "sav": 3
+    },
+    "specs": [
+      {
+        "section": "General information",
+        "rows": [
+          [
+            "Price TTC",
+            "525,000 TND",
+            0
+          ],
+          [
+            "Body type",
+            "SUV",
+            0
+          ],
+          [
+            "Warranty",
+            "3 ans",
+            0
+          ],
+          [
+            "Energy / Fuel",
+            "Hybride léger",
+            0
+          ],
+          [
+            "Importer",
+            "ENNAKL Automobiles",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Engine & power",
+        "rows": [
+          [
+            "Power",
+            "340 CH",
+            1
+          ],
+          [
+            "Gearbox",
+            "Auto 8-speed",
+            0
+          ],
+          [
+            "Known engine defect",
+            "None known",
+            1
+          ]
+        ]
+      },
+      {
+        "section": "Dimensions & boot",
+        "rows": [
+          [
+            "Boot volume",
+            "605 L",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Performance & fuel economy",
+        "rows": [
+          [
+            "Mixed consumption",
+            "Not verified",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Safety systems",
+        "rows": [
+          [
+            "Airbags",
+            "Not verified",
+            0
+          ],
+          [
+            "AEB emergency braking",
+            "Not verified",
+            0
+          ],
+          [
+            "Hill descent control",
+            "Not verified",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Driving aids",
+        "rows": [
+          [
+            "Adaptive ACC",
+            "Not verified",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Comfort & technology",
+        "rows": [
+          [
+            "Headlights",
+            "Not verified",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Warranty & after-sales",
+        "rows": [
+          [
+            "Warranty coverage",
+            "3 ans",
+            0
+          ],
+          [
+            "After-sales network",
+            "ENNAKL Automobiles",
+            0
+          ]
+        ]
+      },
+      {
+        "section": "Source",
+        "rows": [
+          [
+            "Data source",
+            "automobile.tn · October 2026",
             0
           ],
           [
